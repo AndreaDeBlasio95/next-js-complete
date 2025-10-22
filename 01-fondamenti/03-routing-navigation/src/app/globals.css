@@ -1,0 +1,34 @@
+/**
+ * Global Styles
+ * 
+ * Stili globali usando Tailwind CSS.
+ * Tailwind è un framework CSS utility-first che permette di costruire
+ * interfacce rapidamente usando classi predefinite.
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Custom styles
+ * 
+ * Qui possiamo aggiungere stili personalizzati che non sono
+ * disponibili in Tailwind o che vogliamo riutilizzare.
+ */
+
+/* Smooth scrolling per tutta la pagina */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Stile per i link di default */
+a {
+  text-decoration: none;
+}
+
+/* Transizioni smooth per gli stati hover */
+button,
+a {
+  transition: all 0.2s ease-in-out;
+}
